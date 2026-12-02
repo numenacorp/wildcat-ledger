@@ -1,0 +1,1 @@
+{"version":3,"file":"GenerateSaleInvoiceSharableLinkResponse.dto.js","sourceRoot":"","sources":["../../../../src/modules/SaleInvoices/dtos/GenerateSaleInvoiceSharableLinkResponse.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,0CAA0C;CAOtD;AAPD,gGAOC;AADC;IALC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,4CAA4C;QACzD,OAAO,EACL,oEAAoE;KACvE,CAAC;;wEACW"}

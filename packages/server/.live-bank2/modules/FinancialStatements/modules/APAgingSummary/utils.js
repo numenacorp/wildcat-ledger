@@ -1,0 +1,23 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.getAPAgingSummaryDefaultQuery = void 0;
+const moment = require("moment");
+const getAPAgingSummaryDefaultQuery = () => {
+    return {
+        asDate: moment().format('YYYY-MM-DD'),
+        agingDaysBefore: 30,
+        agingPeriods: 3,
+        numberFormat: {
+            precision: 2,
+            divideOn1000: false,
+            showZero: false,
+            formatMoney: 'total',
+            negativeFormat: 'mines',
+        },
+        vendorsIds: [],
+        branchesIds: [],
+        noneZero: false,
+    };
+};
+exports.getAPAgingSummaryDefaultQuery = getAPAgingSummaryDefaultQuery;
+//# sourceMappingURL=utils.js.map

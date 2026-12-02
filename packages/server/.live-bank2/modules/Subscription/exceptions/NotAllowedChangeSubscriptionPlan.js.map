@@ -1,0 +1,1 @@
+{"version":3,"file":"NotAllowedChangeSubscriptionPlan.js","sourceRoot":"","sources":["../../../../src/modules/Subscription/exceptions/NotAllowedChangeSubscriptionPlan.ts"],"names":[],"mappings":";;;AAAA,MAAa,gCAAiC,SAAQ,KAAK;IACzD,YAAY,UAAkB,0CAA0C;QACtE,KAAK,CAAC,OAAO,CAAC,CAAC;QACf,IAAI,CAAC,IAAI,GAAG,kCAAkC,CAAC;IACjD,CAAC;CACF;AALD,4EAKC"}

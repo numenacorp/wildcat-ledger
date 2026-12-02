@@ -1,0 +1,1 @@
+{"version":3,"file":"JournalEntry.js","sourceRoot":"","sources":["../../../src/modules/Ledger/JournalEntry.ts"],"names":[],"mappings":";;;AAEA,MAAa,YAAY;IAGvB,YAAY,KAAmB;QAC7B,MAAM,QAAQ,GAAG;YACf,MAAM,EAAE,CAAC;YACT,KAAK,EAAE,CAAC;SACT,CAAC;QACF,IAAI,CAAC,KAAK,GAAG,EAAE,GAAG,QAAQ,EAAE,GAAG,KAAK,EAAE,CAAC;IACzC,CAAC;CACF;AAVD,oCAUC"}

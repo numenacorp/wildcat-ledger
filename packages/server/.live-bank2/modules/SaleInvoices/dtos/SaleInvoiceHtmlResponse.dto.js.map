@@ -1,0 +1,1 @@
+{"version":3,"file":"SaleInvoiceHtmlResponse.dto.js","sourceRoot":"","sources":["../../../../src/modules/SaleInvoices/dtos/SaleInvoiceHtmlResponse.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,iCAAiC;CAM7C;AAND,8EAMC;AADC;IAJC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,sCAAsC;QACnD,OAAO,EAAE,kBAAkB;KAC5B,CAAC;;sEACkB"}

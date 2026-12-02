@@ -1,0 +1,1 @@
+{"version":3,"file":"SettingsStore.js","sourceRoot":"","sources":["../../../src/modules/Settings/SettingsStore.ts"],"names":[],"mappings":";;;AACA,qEAA8D;AAC9D,8DAA2D;AAE3D,MAAa,aAAc,SAAQ,+BAAc;IAK/C,YAAY,UAA4B,EAAE,SAAc,iCAAe;QACrE,KAAK,CAAC,MAAM,CAAC,CAAC;QAEd,IAAI,CAAC,eAAe,CAAC,CAAC,OAAO,CAAC,CAAC,CAAC;QAChC,IAAI,CAAC,aAAa,CAAC,UAAU,CAAC,CAAC;IACjC,CAAC;CACF;AAXD,sCAWC"}

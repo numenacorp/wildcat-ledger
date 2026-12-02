@@ -1,0 +1,1 @@
+{"version":3,"file":"sanitize-database-name.js","sourceRoot":"","sources":["../../src/utils/sanitize-database-name.ts"],"names":[],"mappings":";;AAAA,oDAGC;AAHD,SAAgB,oBAAoB,CAAC,MAAc;IAEjD,OAAO,MAAM,CAAC,OAAO,CAAC,gBAAgB,EAAE,EAAE,CAAC,CAAC;AAC9C,CAAC"}

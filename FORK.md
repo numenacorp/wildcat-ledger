@@ -38,6 +38,7 @@ over, and so that anyone comparing the two knows where to look.
 | 13 | `packages/server/src/modules/Ledger/LedgerEntriesStorage.service.ts` | The tracking assignments of a ledger row are inserted one at a time | A line with two tracking categories got ledger rows carrying neither: the single insert of both was refused on MySQL and MariaDB, and the refusal was lost in the save queue. Worth sending upstream. |
 | 14 | `packages/server/src/common/config/` (new `database-ssl.ts`), and the five places a database connection is built | Every database connection uses TLS when `DB_SSL=true` | A managed database accepts only encrypted connections, and there was no setting for it |
 | 15 | `packages/server/src/modules/Ledger/LedgerEntriesStorage.service.ts`, `LedgerContactStorage.service.ts`, `LedgetAccountStorage.service.ts` | A ledger row or a balance that cannot be saved fails the write | Rows and balance updates were pushed onto a queue and the queue only drained, so a failure went unseen. A row that failed to save left a document with rows missing from the books; a deadlock on a contact's balance was swallowed and the write carried on after the database had rolled its transaction back, leaving balances changed for documents that no longer existed. Worth sending upstream. |
+| 16 | `packages/server/src/modules/Plaid/Plaid.module.ts`, `packages/server/src/common/config/plaid.ts` | With `PLAID_ENV=simulated` the Plaid client is a stand-in that answers from feeds kept on disk (`SIMULATED_BANK_DIR`, default `.local/simulated-bank`) | Test mode: a bank feed with chosen lines and dates, and nothing sent to Plaid |
 
 ## Added
 
@@ -47,7 +48,8 @@ over, and so that anyone comparing the two knows where to look.
 | Bills, vendors and bill payments kept by the extension, posting through the ledger: a bill may be voided and still edited or paid, and a payment is recognised on the cash basis line by line, to the cent | `packages/server/src/modules/LedgerExt/Trade/` |
 | Tracking categories and options as records, and links between a line and an option made and removed on their own, each with an id | `packages/server/src/modules/LedgerExt/Tracking/` |
 | Fixed assets with value updates, loans, and opening balances imported once, each posting through the ledger | `packages/server/src/modules/LedgerExt/Books/` |
-| Bank routes that answer empty lists until there is a bank feed | `packages/server/src/modules/LedgerExt/Bank/` |
+| The bank feed: connections made through Plaid Link, a bank account with its own ledger account for each deposit account and card, lines read by Plaid's cursor and held until the account is confirmed, and a line categorized to one account, split over several or excluded, posting through the ledger | `packages/server/src/modules/LedgerExt/Bank/`, migration `20261114100000_ledger_ext_create_bank_tables` |
+| Test mode's simulated bank: the stand-in for Plaid and the routes that make a feed and add lines to it (`ledger/simulated-bank`, 404 unless `PLAID_ENV=simulated`) | `packages/server/src/modules/Plaid/SimulatedPlaid.ts`, `packages/server/src/modules/LedgerExt/Bank/SimulatedBank.controller.ts`, `SimulatedBank.dto.ts` |
 | Tests that create an organization per spec file | `packages/server/test/ledger/` |
 | One Compose file for the local stack, and a script that brings it up | `docker-compose.yml`, `docker-compose.local.yml` (the converter on the host's network, for a server run on the host), `scripts/local-up.sh` |
 | A check that keeps this fork's own files to generic accounting | `scripts/check-terms.mjs` |

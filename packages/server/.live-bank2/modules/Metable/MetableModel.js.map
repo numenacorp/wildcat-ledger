@@ -1,0 +1,1 @@
+{"version":3,"file":"MetableModel.js","sourceRoot":"","sources":["../../../src/modules/Metable/MetableModel.ts"],"names":[],"mappings":";;;AAAA,MAAa,OAAO;IAClB,MAAM,KAAK,SAAS;QAClB,OAAO;YACL,QAAQ,CAAC,OAAO,EAAE,GAAG;gBACnB,OAAO,CAAC,KAAK,CAAC,KAAK,EAAE,GAAG,CAAC,CAAC;YAC5B,CAAC;SACF,CAAC;IACJ,CAAC;CACF;AARD,0BAQC"}

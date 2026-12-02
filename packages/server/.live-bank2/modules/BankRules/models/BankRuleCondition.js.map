@@ -1,0 +1,1 @@
+{"version":3,"file":"BankRuleCondition.js","sourceRoot":"","sources":["../../../../src/modules/BankRules/models/BankRuleCondition.ts"],"names":[],"mappings":";;;AAAA,iDAA2C;AAG3C,MAAa,iBAAkB,SAAQ,iBAAS;IAU9C,MAAM,KAAK,SAAS;QAClB,OAAO,sBAAsB,CAAC;IAChC,CAAC;IAKD,IAAI,UAAU;QACZ,OAAO,EAAE,CAAC;IACZ,CAAC;IAKD,MAAM,KAAK,iBAAiB;QAC1B,OAAO,EAAE,CAAC;IACZ,CAAC;CACF;AA3BD,8CA2BC"}

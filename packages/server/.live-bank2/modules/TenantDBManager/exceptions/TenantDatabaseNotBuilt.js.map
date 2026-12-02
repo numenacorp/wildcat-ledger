@@ -1,0 +1,1 @@
+{"version":3,"file":"TenantDatabaseNotBuilt.js","sourceRoot":"","sources":["../../../../src/modules/TenantDBManager/exceptions/TenantDatabaseNotBuilt.ts"],"names":[],"mappings":";;;AAAA,MAAa,sBAAuB,SAAQ,KAAK;IAC/C,YAAY,cAAsB,mCAAmC;QACnE,KAAK,CAAC,WAAW,CAAC,CAAC;QACnB,IAAI,CAAC,IAAI,GAAG,wBAAwB,CAAC;IACvC,CAAC;CACF;AALD,wDAKC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"SearchableBaseModel.js","sourceRoot":"","sources":["../../../../src/modules/DynamicListing/models/SearchableBaseModel.ts"],"names":[],"mappings":";;;AAUO,MAAM,wBAAwB,GAAG,CACtC,KAAQ,EACR,EAAE,CACF,MAAM,mBAAoB,SAAQ,KAAK;IAIrC,MAAM,KAAK,UAAU;QACnB,MAAM,IAAI,CAAC;IACb,CAAC;IAKD,MAAM,KAAK,WAAW;QACpB,OAAO,EAAE,CAAC;IACZ,CAAC;CACF,CAAC;AAjBS,QAAA,wBAAwB,4BAiBjC"}

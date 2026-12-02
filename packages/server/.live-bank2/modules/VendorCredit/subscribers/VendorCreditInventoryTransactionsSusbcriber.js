@@ -1,0 +1,59 @@
+"use strict";
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.VendorCreditInventoryTransactionsSubscriber = void 0;
+const VendorCreditInventoryTransactions_1 = require("../commands/VendorCreditInventoryTransactions");
+const event_emitter_1 = require("@nestjs/event-emitter");
+const common_1 = require("@nestjs/common");
+const events_1 = require("../../../common/events/events");
+let VendorCreditInventoryTransactionsSubscriber = class VendorCreditInventoryTransactionsSubscriber {
+    constructor(inventoryTransactions) {
+        this.inventoryTransactions = inventoryTransactions;
+    }
+    async writeInventoryTransactionsOnceCreated({ vendorCredit, trx, }) {
+        if (!vendorCredit.openedAt)
+            return null;
+        await this.inventoryTransactions.createInventoryTransactions(vendorCredit, trx);
+    }
+    async rewriteInventroyTransactionsOnceEdited({ oldVendorCredit, vendorCredit, trx, }) {
+        if (!vendorCredit.openedAt)
+            return null;
+        await this.inventoryTransactions.editInventoryTransactions(oldVendorCredit.id, vendorCredit, trx);
+    }
+    async revertInventoryTransactionsOnceDeleted({ vendorCreditId, trx, }) {
+        await this.inventoryTransactions.deleteInventoryTransactions(vendorCreditId, trx);
+    }
+};
+exports.VendorCreditInventoryTransactionsSubscriber = VendorCreditInventoryTransactionsSubscriber;
+__decorate([
+    (0, event_emitter_1.OnEvent)(events_1.events.vendorCredit.onCreated),
+    (0, event_emitter_1.OnEvent)(events_1.events.vendorCredit.onOpened),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Object]),
+    __metadata("design:returntype", Promise)
+], VendorCreditInventoryTransactionsSubscriber.prototype, "writeInventoryTransactionsOnceCreated", null);
+__decorate([
+    (0, event_emitter_1.OnEvent)(events_1.events.vendorCredit.onEdited),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Object]),
+    __metadata("design:returntype", Promise)
+], VendorCreditInventoryTransactionsSubscriber.prototype, "rewriteInventroyTransactionsOnceEdited", null);
+__decorate([
+    (0, event_emitter_1.OnEvent)(events_1.events.vendorCredit.onDeleted),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Object]),
+    __metadata("design:returntype", Promise)
+], VendorCreditInventoryTransactionsSubscriber.prototype, "revertInventoryTransactionsOnceDeleted", null);
+exports.VendorCreditInventoryTransactionsSubscriber = VendorCreditInventoryTransactionsSubscriber = __decorate([
+    (0, common_1.Injectable)(),
+    __metadata("design:paramtypes", [VendorCreditInventoryTransactions_1.VendorCreditInventoryTransactions])
+], VendorCreditInventoryTransactionsSubscriber);
+//# sourceMappingURL=VendorCreditInventoryTransactionsSusbcriber.js.map

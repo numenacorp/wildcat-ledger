@@ -1,0 +1,1 @@
+{"version":3,"file":"PaymentLink.js","sourceRoot":"","sources":["../../../../src/modules/PaymentLinks/models/PaymentLink.ts"],"names":[],"mappings":";;;AAAA,iEAAkE;AAElE,MAAa,WAAY,SAAQ,yBAAW;IAiB1C,MAAM,KAAK,SAAS;QAClB,OAAO,eAAe,CAAC;IACzB,CAAC;IAMD,MAAM,KAAK,UAAU;QACnB,OAAO,CAAC,WAAW,EAAE,WAAW,CAAC,CAAC;IACpC,CAAC;CACF;AA5BD,kCA4BC"}

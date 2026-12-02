@@ -1,0 +1,1 @@
+{"version":3,"file":"GetBankRuleTransformer.js","sourceRoot":"","sources":["../../../../src/modules/BankRules/queries/GetBankRuleTransformer.ts"],"names":[],"mappings":";;;AAAA,+DAAgE;AAEhE,MAAa,sBAAuB,SAAQ,yBAAW;IAAvD;;QAKS,sBAAiB,GAAG,GAAa,EAAE;YACxC,OAAO,EAAE,CAAC;QACZ,CAAC,CAAC;IACJ,CAAC;CAAA;AARD,wDAQC"}

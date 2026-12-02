@@ -1,0 +1,1 @@
+{"version":3,"file":"SaleInvoiceState.dto.js","sourceRoot":"","sources":["../../../../src/modules/SaleInvoices/dtos/SaleInvoiceState.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,2BAA2B;CAQvC;AARD,kEAQC;AADC;IANC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,sDAAsD;QACnE,OAAO,EAAE,CAAC;QACV,IAAI,EAAE,MAAM;QACZ,QAAQ,EAAE,IAAI;KACf,CAAC;;sEACwB"}

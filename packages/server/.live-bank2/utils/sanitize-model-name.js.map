@@ -1,0 +1,1 @@
+{"version":3,"file":"sanitize-model-name.js","sourceRoot":"","sources":["../../src/utils/sanitize-model-name.ts"],"names":[],"mappings":";;;AAAA,mCAA+C;AAExC,MAAM,iBAAiB,GAAG,CAAC,SAAiB,EAAE,EAAE;IACrD,OAAO,IAAA,mBAAU,EAAC,IAAA,kBAAS,EAAC,SAAS,CAAC,CAAC,CAAC;AAC1C,CAAC,CAAC;AAFW,QAAA,iBAAiB,qBAE5B"}

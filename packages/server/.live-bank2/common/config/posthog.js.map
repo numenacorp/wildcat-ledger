@@ -1,0 +1,1 @@
+{"version":3,"file":"posthog.js","sourceRoot":"","sources":["../../../src/common/config/posthog.ts"],"names":[],"mappings":";;AAAA,2CAA4C;AAE5C,kBAAe,IAAA,mBAAU,EAAC,SAAS,EAAE,GAAG,EAAE,CAAC,CAAC;IAC1C,MAAM,EAAE,OAAO,CAAC,GAAG,CAAC,eAAe;IACnC,IAAI,EAAE,OAAO,CAAC,GAAG,CAAC,YAAY,IAAI,0BAA0B;CAC7D,CAAC,CAAC,CAAC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"ViewColumn.model.js","sourceRoot":"","sources":["../../../../src/modules/Views/models/ViewColumn.model.ts"],"names":[],"mappings":";;;AAAA,iDAA2C;AAE3C,MAAa,UAAW,SAAQ,iBAAS;IAIvC,MAAM,KAAK,SAAS;QAClB,OAAO,kBAAkB,CAAC;IAC5B,CAAC;IAKD,IAAI,UAAU;QACZ,OAAO,EAAE,CAAC;IACZ,CAAC;IAKD,MAAM,KAAK,gBAAgB;QACzB,OAAO,EAAE,CAAC;IACZ,CAAC;CACF;AArBD,gCAqBC"}

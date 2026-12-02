@@ -1,0 +1,1 @@
+{"version":3,"file":"Document.model.js","sourceRoot":"","sources":["../../../../src/modules/Attachments/models/Document.model.ts"],"names":[],"mappings":";;;AAAA,yEAA0E;AAE1E,MAAa,aAAc,SAAQ,iCAAe;IAShD,MAAM,KAAK,SAAS;QAClB,OAAO,WAAW,CAAC;IACrB,CAAC;IAKD,IAAI,UAAU;QACZ,OAAO,CAAC,WAAW,EAAE,WAAW,CAAC,CAAC;IACpC,CAAC;CACF;AAnBD,sCAmBC"}

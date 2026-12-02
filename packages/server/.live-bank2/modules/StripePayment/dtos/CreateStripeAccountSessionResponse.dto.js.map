@@ -1,0 +1,1 @@
+{"version":3,"file":"CreateStripeAccountSessionResponse.dto.js","sourceRoot":"","sources":["../../../../src/modules/StripePayment/dtos/CreateStripeAccountSessionResponse.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,qCAAqC;CAOjD;AAPD,sFAOC;AADC;IALC,IAAA,qBAAW,EAAC;QACX,WAAW,EACT,yEAAyE;QAC3E,OAAO,EAAE,oBAAoB;KAC9B,CAAC;;4EACoB"}

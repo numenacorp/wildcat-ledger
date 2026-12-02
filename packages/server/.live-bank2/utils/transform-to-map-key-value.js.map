@@ -1,0 +1,1 @@
+{"version":3,"file":"transform-to-map-key-value.js","sourceRoot":"","sources":["../../src/utils/transform-to-map-key-value.ts"],"names":[],"mappings":";;;AAAO,MAAM,sBAAsB,GAAG,CACpC,UAAe,EACf,GAAY,EACD,EAAE;IAEb,OAAO,IAAI,GAAG,CAAC,UAAU,CAAC,GAAG,CAAC,CAAC,IAAI,EAAE,EAAE,CAAC,CAAC,IAAI,CAAC,GAAG,CAAC,EAAE,IAAI,CAAC,CAAC,CAAC,CAAC;AAC9D,CAAC,CAAC;AANW,QAAA,sBAAsB,0BAMjC"}

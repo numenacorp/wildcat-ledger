@@ -1,0 +1,1 @@
+{"version":3,"file":"StripeWebhookEvent.js","sourceRoot":"","sources":["../../../../src/modules/Subscription/models/StripeWebhookEvent.ts"],"names":[],"mappings":";;;AAAA,yCAAkC;AAClC,iEAAkE;AAElE,MAAa,kBAAmB,SAAQ,IAAA,iBAAK,EAAC,yBAAW,CAAC;IAUxD,MAAM,KAAK,SAAS;QAClB,OAAO,uBAAuB,CAAC;IACjC,CAAC;IAKD,IAAI,UAAU;QACZ,OAAO,CAAC,WAAW,EAAE,WAAW,CAAC,CAAC;IACpC,CAAC;CACF;AApBD,gDAoBC"}

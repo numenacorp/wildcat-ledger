@@ -1,0 +1,1 @@
+{"version":3,"file":"SaleEstimateStateResponse.dto.js","sourceRoot":"","sources":["../../../../src/modules/SaleEstimates/dtos/SaleEstimateStateResponse.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,4BAA4B;CAQxC;AARD,oEAQC;AADC;IANC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,uDAAuD;QACpE,OAAO,EAAE,CAAC;QACV,IAAI,EAAE,MAAM;QACZ,QAAQ,EAAE,IAAI;KACf,CAAC;;uEACwB"}

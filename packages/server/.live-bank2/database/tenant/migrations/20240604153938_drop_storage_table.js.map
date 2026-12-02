@@ -1,0 +1,1 @@
+{"version":3,"file":"20240604153938_drop_storage_table.js","sourceRoot":"","sources":["../../../../src/database/tenant/migrations/20240604153938_drop_storage_table.ts"],"names":[],"mappings":"AAAA,OAAO,CAAC,EAAE,GAAG,UAAU,IAAI;IACzB,OAAO,IAAI,CAAC,MAAM,CAAC,iBAAiB,CAAC,SAAS,CAAC,CAAC;AAClD,CAAC,CAAC;AAEF,OAAO,CAAC,IAAI,GAAG,UAAU,KAAK,IAAG,CAAC,CAAC"}

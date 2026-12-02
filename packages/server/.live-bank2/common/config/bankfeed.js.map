@@ -1,0 +1,1 @@
+{"version":3,"file":"bankfeed.js","sourceRoot":"","sources":["../../../src/common/config/bankfeed.ts"],"names":[],"mappings":";;AAAA,2CAA4C;AAE5C,kBAAe,IAAA,mBAAU,EAAC,UAAU,EAAE,GAAG,EAAE,CAAC,CAAC;IAC3C,OAAO,EACL,OAAO,CAAC,GAAG,CAAC,iBAAiB,KAAK,MAAM;QACxC,OAAO,CAAC,GAAG,CAAC,iBAAiB,KAAK,KAAK;CAC1C,CAAC,CAAC,CAAC"}

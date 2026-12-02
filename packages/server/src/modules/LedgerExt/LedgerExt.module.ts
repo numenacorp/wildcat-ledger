@@ -20,7 +20,11 @@ import { LedgerAccountsService } from './Accounts/LedgerAccounts.service';
 import { LedgerAccountsController } from './Accounts/LedgerAccounts.controller';
 import { ExtSequencesService } from './common/ExtSequences.service';
 import { ExtTrackingService } from './Tracking/ExtTracking.service';
+import { PlaidModule } from '../Plaid/Plaid.module';
 import { LedgerBankController } from './Bank/LedgerBank.controller';
+import { LedgerBankAccountsService } from './Bank/LedgerBankAccounts.service';
+import { LedgerBankLinesService } from './Bank/LedgerBankLines.service';
+import { SimulatedBankController } from './Bank/SimulatedBank.controller';
 import { OpeningEntriesService } from './Books/OpeningEntries.service';
 import { LedgerFixedAssetsService } from './Books/LedgerFixedAssets.service';
 import { LedgerLoansService } from './Books/LedgerLoans.service';
@@ -100,6 +104,7 @@ const shared = [
   imports: [
     TenancyModule,
     TenancyDatabaseModule,
+    PlaidModule,
     BullModule.registerQueue({ name: OrganizationBuildQueue }),
   ],
   controllers: [
@@ -126,6 +131,7 @@ const shared = [
     LedgerLoansController,
     LedgerOpeningBalancesController,
     LedgerBankController,
+    SimulatedBankController,
   ],
   providers: [
     ...shared,
@@ -150,6 +156,8 @@ const shared = [
     LedgerFixedAssetsService,
     LedgerLoansService,
     LedgerOpeningBalancesService,
+    LedgerBankAccountsService,
+    LedgerBankLinesService,
   ],
   exports: [...shared],
 })

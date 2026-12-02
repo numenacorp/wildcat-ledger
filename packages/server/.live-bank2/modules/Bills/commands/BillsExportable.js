@@ -1,0 +1,48 @@
+"use strict";
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.BillsExportable = void 0;
+const Bills_application_1 = require("../Bills.application");
+const common_1 = require("@nestjs/common");
+const Exportable_1 = require("../../Export/Exportable");
+const constants_1 = require("../../Export/constants");
+const ExportableModel_decorator_1 = require("../../Export/decorators/ExportableModel.decorator");
+const Bill_1 = require("../models/Bill");
+let BillsExportable = class BillsExportable extends Exportable_1.Exportable {
+    constructor(billsApplication) {
+        super();
+        this.billsApplication = billsApplication;
+    }
+    exportable(query) {
+        const filterQuery = (query) => {
+            query.withGraphFetched('branch');
+            query.withGraphFetched('warehouse');
+        };
+        const parsedQuery = {
+            sortOrder: 'desc',
+            columnSortBy: 'created_at',
+            ...query,
+            page: 1,
+            pageSize: constants_1.EXPORT_SIZE_LIMIT,
+            filterQuery,
+        };
+        return this.billsApplication
+            .getBills(parsedQuery)
+            .then((output) => output.data);
+    }
+};
+exports.BillsExportable = BillsExportable;
+exports.BillsExportable = BillsExportable = __decorate([
+    (0, common_1.Injectable)(),
+    (0, ExportableModel_decorator_1.ExportableService)({ name: Bill_1.Bill.name }),
+    __metadata("design:paramtypes", [Bills_application_1.BillsApplication])
+], BillsExportable);
+//# sourceMappingURL=BillsExportable.js.map

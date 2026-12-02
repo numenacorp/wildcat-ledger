@@ -1,0 +1,1 @@
+{"version":3,"file":"CreditNoteStateResponse.dto.js","sourceRoot":"","sources":["../../../../src/modules/CreditNotes/dtos/CreditNoteStateResponse.dto.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,6CAA8C;AAE9C,MAAa,0BAA0B;CAMtC;AAND,gEAMC;AADC;IAJC,IAAA,qBAAW,EAAC;QACX,WAAW,EAAE,0CAA0C;QACvD,OAAO,EAAE,CAAC;KACX,CAAC;;qEACwB"}
